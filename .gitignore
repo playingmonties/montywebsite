@@ -1,0 +1,10 @@
+# System files
+.DS_Store
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
